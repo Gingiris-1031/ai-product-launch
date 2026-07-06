@@ -1,0 +1,1 @@
+AI product launch GTM playbook — lives in the gingiris-skills monorepo. clawhub install or npx skills add
