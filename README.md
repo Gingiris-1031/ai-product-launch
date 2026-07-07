@@ -14,4 +14,4 @@
 | Entire monorepo | `npx skills add Gingiris-1031/gingiris-skills` |
 | This skill via ClawHub | `clawhub install ai-product-launch` |
 
-Licensed MIT-0 — authored by [Gingiris](https://clawhub.ai/user/gingiris) (@WeiYipei)
+Licensed MIT-0 — authored by [Gingiris](https://clawhub.ai/gingiris-1031) (@WeiYipei)
